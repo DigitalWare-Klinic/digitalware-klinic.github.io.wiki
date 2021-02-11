@@ -3,3 +3,5 @@
 |Versión|Fecha Publicación|Autor|Cambio|
 |:------|:----|:----|:-----|
 |1.0|10-02-2021|Diana Rodriguez|Ajustes al perfil del recurso Patient, se incluyen los siguientes perfiles de recursos: Location, Organization, Practitioner, HealthcareService, Schedule, Slot, Appointment.|
+
+[Ver documentación FHIR para INDISA](https://digitalware-klinic.github.io/fhir/indisa)
