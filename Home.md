@@ -8,4 +8,4 @@
 |4.0|17-02-2021|Diana Rodriguez|Ajuste especificación y ejemplos del recurso Encounter, ajuste ejemplo del recurso Coverage y se incluye especificación y ejemplo del recurso: ServiceRequest.
 |5.0|19-02-2021|Diana Rodriguez|Ajuste especificación y ejemplos del recurso Patient, Practitioner, Coverage, Schedule y Encounter y se incluye especificación y ejemplo del recurso: Composition.
 
-[Ver documentación FHIR para INDISA](https://digitalware-klinic.github.io/fhir/indisa/index)
+[Ver documentación FHIR para INDISA](https://digitalware-klinic.github.io/fhir/indisa/)
