@@ -9,7 +9,7 @@
 |5.0|19-02-2021|Diana Rodriguez|Ajuste especificación y ejemplos del recurso Patient, Practitioner, Coverage, Schedule y Encounter y se incluye especificación y ejemplo del recurso: Composition.
 |6.0|25-02-2021|Diana Rodriguez|Ajuste especificación y ejemplos del recurso ServiceRequest (Se incluyen para Laboratorio) y se incluye especificación y ejemplos de los recursos: MessageHeader, Observation (Laboratorio), DiagnosticReport (Laboratorio), Questionnaire y QuestionnaireResponse.
 |7.0|02-03-2021|Diana Rodriguez|Ajuste ejemplo del recurso Observation (Para Laboratorio Clinico).
-|8.0|02-03-2021|Diana Rodriguez|Especificación de perfiles y ejemplos de los recursos para Imagenología Diagnostica:  DiagnosticReport, ImagingStudy, ServiceRequest, Condition y se incluyen ejemplos y perfiles para recursos complementarios a esta entrega:  Procedure, Device, Composition, Media, Binary, Endpoint y Bundle.
+|8.0|03-03-2021|Diana Rodriguez|Especificación de perfiles y ejemplos de los recursos para Imagenología Diagnostica:  DiagnosticReport, ImagingStudy, ServiceRequest, Condition y se incluyen ejemplos y perfiles para recursos complementarios a esta entrega:  Procedure, Device, Composition, Media, Binary, Endpoint y Bundle.
 |9.0|10-03-2021|Diana Rodriguez|Especificación de perfiles y ejemplos de los recursos para Medicamentos:  Medication, MedicationRequest, MedicationDispense, MedicationAdministration; Especificación de perfil y ejemplo del recurso Specimen (Laboratorio Clínico) - manejo del elemento contained y Especificación de perfil y ejemplos para Dispositivos Biomédicos: Device (Ejemplos para dispositivos implantables y biomédicos electrónicos).
 
 
