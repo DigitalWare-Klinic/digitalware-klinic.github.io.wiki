@@ -13,4 +13,4 @@
 |9.0|10-03-2021|Diana Rodriguez|Especificación de perfiles y ejemplos de los recursos para Medicamentos:  Medication, MedicationRequest, MedicationDispense, MedicationAdministration; Especificación de perfil y ejemplo del recurso Specimen (Laboratorio Clínico) - manejo del elemento contained y Especificación de perfil y ejemplos para Dispositivos Biomédicos: Device (Ejemplos para dispositivos implantables y biomédicos electrónicos).
 
 
-[Ver documentación FHIR para INDISA](https://digitalware-klinic.github.io/fhir/indisa/)
+[Ver documentación FHIR para INDISA](https://digitalware-klinic.github.io/fhir/indisa/index.html)
