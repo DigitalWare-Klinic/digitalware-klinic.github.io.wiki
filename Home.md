@@ -14,4 +14,4 @@
 |10.0|18-03-2021|Diana Rodriguez|Inclusión escenario "Medical Devices".
 
 
-[Ver documentación FHIR para INDISA](https://digitalware-klinic.github.io/fhir/indisa/index.html)
+[Ver documentación FHIR para INDISA](https://digitalware-klinic.github.io/fhir/indisa/)
