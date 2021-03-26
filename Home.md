@@ -14,4 +14,4 @@
 |10.0|18-03-2021|Diana Rodriguez|Inclusión escenario "Medical Devices".
 |11.0|23-03-2021|Diana Rodriguez|Ajuste escenario "Push notification", Especificación Perfiles y Ejemplos de los recursos: Subscription, SupplyDelivery y SupplyRequest, Eliminación de la documentación, del recurso AppointmentResponse (perfil y ejemplo). 
 
-[Ver documentación FHIR para INDISA](https://digitalware-klinic.github.io/fhir/indisa/)
+[Ver documentación FHIR para INDISA](https://digitalware-klinic.github.io/fhir/indisa/toc.html)
