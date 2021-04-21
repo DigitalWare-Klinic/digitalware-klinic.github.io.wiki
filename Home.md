@@ -13,5 +13,6 @@
 |9.0|10-03-2021|Diana Rodriguez|Especificación de perfiles y ejemplos de los recursos para Medicamentos:  Medication, MedicationRequest, MedicationDispense, MedicationAdministration; Especificación de perfil y ejemplo del recurso Specimen (Laboratorio Clínico) - manejo del elemento contained y Especificación de perfil y ejemplos para Dispositivos Biomédicos: Device (Ejemplos para dispositivos implantables y biomédicos electrónicos).
 |10.0|18-03-2021|Diana Rodriguez|Inclusión escenario "Medical Devices".
 |11.0|23-03-2021|Diana Rodriguez|Ajuste escenario "Push notification", Especificación Perfiles y Ejemplos de los recursos: Subscription, SupplyDelivery y SupplyRequest, Eliminación de la documentación, del recurso AppointmentResponse (perfil y ejemplo). 
+|12.0|21-04-2021|Diana Rodriguez|Ajuste Especificación Perfil ServiceRequest:  inclusión elementos supportingInfo y specimen e Inclusión perfil y ejemplo del recurso Claim. 
 
 [Ver documentación FHIR para INDISA](https://digitalware-klinic.github.io/fhir/indisa/toc.html)
